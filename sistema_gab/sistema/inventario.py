@@ -25,6 +25,7 @@ class GestorInventario:
 
     def listar(self):
         return list(self.materiales.values())
+        # Devuelve los materiales registrados en el inventario.
 
     def bajo_minimo(self):
         """RN-INV-02: materiales cuya existencia está por debajo del stock mínimo."""
