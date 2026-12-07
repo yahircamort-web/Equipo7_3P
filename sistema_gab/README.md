@@ -29,3 +29,19 @@ Para la evidencia del Anexo B:
 pytest -v > resultados_pytest.txt
 python demo.py > corrida_demo.txt
 ```
+
+## Estructura del sistema
+
+El proyecto está organizado en tres módulos principales:
+
+- **Inventario:** administra las materias primas y sus existencias.
+- **Pedidos y logística:** gestiona clientes, pedidos y rutas de entrega.
+- **Producción y calidad:** administra las órdenes de producción, estaciones y controles de calidad.
+
+## Pruebas del sistema
+
+El proyecto incluye pruebas automatizadas mediante pytest para verificar el funcionamiento de los módulos y sus operaciones.
+
+## Persistencia de datos
+
+La información del sistema se almacena mediante archivos CSV, permitiendo conservar los registros entre ejecuciones.
